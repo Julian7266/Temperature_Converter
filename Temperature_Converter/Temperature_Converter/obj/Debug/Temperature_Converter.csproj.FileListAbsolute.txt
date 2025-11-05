@@ -1,0 +1,10 @@
+D:\Temperature_Converter\Temperature_Converter\bin\Debug\Temperature_Converter.exe.config
+D:\Temperature_Converter\Temperature_Converter\bin\Debug\Temperature_Converter.exe
+D:\Temperature_Converter\Temperature_Converter\bin\Debug\Temperature_Converter.pdb
+D:\Temperature_Converter\Temperature_Converter\obj\Debug\Temperature_Converter.csproj.AssemblyReference.cache
+D:\Temperature_Converter\Temperature_Converter\obj\Debug\Temperature_Converter.Properties.Resources.resources
+D:\Temperature_Converter\Temperature_Converter\obj\Debug\Temperature_Converter.csproj.GenerateResource.cache
+D:\Temperature_Converter\Temperature_Converter\obj\Debug\Temperature_Converter.csproj.CoreCompileInputs.cache
+D:\Temperature_Converter\Temperature_Converter\obj\Debug\Temperature_Converter.exe
+D:\Temperature_Converter\Temperature_Converter\obj\Debug\Temperature_Converter.pdb
+D:\Temperature_Converter\Temperature_Converter\obj\Debug\Temperature_Converter.frmTemperature.resources
